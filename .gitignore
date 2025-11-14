@@ -1,0 +1,14 @@
+# 模型权重 / checkpoint
+*.pth
+*.pt
+checkpoints/
+weights/
+
+# 数据集
+datasets/
+sam_bg_bench/
+
+# 其它大文件
+*.zip
+*.tar
+*.tar.gz
